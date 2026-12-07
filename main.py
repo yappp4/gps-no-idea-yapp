@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """The GPS Has No Idea Where You Are -- make.fun entry.
 
 Writes exactly one line of GPS dialogue to /output/entry.txt.
